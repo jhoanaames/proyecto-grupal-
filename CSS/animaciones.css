@@ -1,0 +1,57 @@
+@keyframes animacion-texto-header{
+    0%{
+        background: linear-gradient(45deg,#2A8C70,#34BF98,#b67ac2,#af48c4,#4E2559);
+        /*color: #2e86c1;*/
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    25%{
+        background: linear-gradient(45deg,#4E2559,#2A8C70,#34BF98,#F29580,#af48c4);
+        /*color: #2e86c1;*/
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    50%{
+        background: linear-gradient(45deg,#af48c4,#4E2559,#2A8C70,#34BF98,#F29580);
+        /*color: #2e86c1;*/
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    75%{
+        background: linear-gradient(45deg,#F29580,#af48c4c2,#4E2559,#2e86c1,#34BF98);
+        /*color: #2e86c1;*/
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    100%{
+        background: linear-gradient(45deg,#34BF98,#F29580,#af48c4c2,#4E2559,#2e86c1);
+        /*color: #2e86c1;*/
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent; 
+    }
+}
+/* @keyframes deslizar {
+    0% { transform: translateX(0);
+        opacity: 1;
+    }
+    10% { transform: translateX(0); }
+    20% { transform: translateX(-100%); }
+    30% { transform: translateX(-100%); }
+    40% { transform: translateX(-200%); }
+    50% { transform: translateX(-200%); }
+    60% { transform: translateX(-300%); }
+    70% { transform: translateX(-300%); }
+    80% { transform: translateX(-400%); }
+    90% { transform: translateX(-400%); }
+    100% { transform: translateX(0); }
+} */
+@keyframes rotar {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
+

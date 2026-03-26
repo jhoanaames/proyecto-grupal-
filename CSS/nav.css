@@ -1,0 +1,86 @@
+
+@keyframes movimiento-logo{
+    0%{
+    transform: translateX(0px);
+    }
+    25%{
+        transform: translateX(3px);
+
+    }
+    50%{
+        transform: translateX(8px);
+        
+    }
+    75%{
+        transform: translateX(4px);
+
+    }
+    100%{
+        transform: translateX(0px);
+
+    }
+}
+nav{
+    background-color:var(--color-2);
+    color: #fafafa;
+    overflow: hidden; /*para que no sepiedan las propiedades del nav - funciona con el float*/
+    padding: 20px 10px;;
+ position: fixed;
+    width: 100%;
+    z-index: 100;
+    display: flex ;
+    
+    
+} 
+
+
+/*LOGO*/
+.con-nav{
+    display: grid;
+    grid-template-columns: 10% 90%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo h1{
+    font-size: 2rem;
+}
+.logo img{
+height: 2rem;
+}
+
+
+
+
+.con-opciones ul {
+    display: flex;
+    list-style: none;
+    gap: 3%;
+    justify-content: end;
+    align-items: center;
+    
+
+}
+nav ul li a{
+    color: #2A8C70;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    align-items: center;
+    transition:  all .3s ease-in;
+}
+nav ul li a:hover{
+    color: var(--color-5);
+    
+    border-bottom: 3px solid var(--color-5);
+    padding-bottom: 7px;
+    
+}
+nav ul li a:active{
+    color: rgb(133, 158, 42);
+    
+    border-bottom: 3px solid rgb(133, 158, 42);
+    padding-bottom: 7px;
+    
+}

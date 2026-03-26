@@ -1,0 +1,43 @@
+
+footer{
+    color: white;
+}
+.footer01{
+background-color: #382550;
+padding: 40px 0;
+}
+.footer02{
+    background-color: #1f152b;   
+    padding: 40px 0;
+}
+.footer01 .container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.footer01 .container .colum-2{
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+row-gap: 20px;
+}
+.footer01 .container .colum-2 h4{
+    grid-column: span 5;
+}
+.footer01 .container .colum-2 .horario{
+    grid-column: span 5;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+}
+
+.footer02 .container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    row-gap: 40px;
+    font-weight: bold;
+    font-size: 1.2 em;
+}
+.footer02 .container h4{
+    grid-column: span 4;
+    
+}
